@@ -1050,15 +1050,15 @@
       "audience": "family"
     },
     "Bunardzhik Hill Sunset Viewpoint": {
-      "location": "Bunardzhik (Liberators Hill), Central Plovdiv",
+      "location": "Bunardzhik Hill (Alyosha Hill), Central Plovdiv",
       "area": "",
-      "description": "Easily walkable central climb with panoramic sunset views over the Thracian plain; no booking required and entirely language-neutral.",
+      "description": "Paved, walkable central climb with panoramic views over the Thracian plain; entirely self-guided and non-verbal.",
       "tags": [],
       "url": "",
       "practical": "",
       "discovered": "2026-08-14",
       "source": "find",
-      "last_suggested": "2026-08-14",
+      "last_suggested": "2026-12-11",
       "audience": "adult"
     },
     "Island Park Svoboda (Остров Свобода)": {
@@ -1336,174 +1336,33 @@
       "source": "find",
       "last_suggested": "2026-11-27",
       "audience": "adult"
+    },
+    "Krumovo Aviation Museum": {
+      "location": "Plovdiv Airport Complex, Krumovo",
+      "area": "",
+      "description": "Spacious, secure outdoor airpark just 15 minutes away where a preschooler can roam freely and marvel at real historic planes and helicopters.",
+      "tags": [],
+      "url": "",
+      "practical": "",
+      "discovered": "2026-12-11",
+      "source": "find",
+      "last_suggested": "2026-12-11",
+      "audience": "family"
+    },
+    "Bubbu Bear Children's Center & Play Zone": {
+      "location": "Bubbu Bear, Plovdiv",
+      "area": "",
+      "description": "A dependable, safe play facility designed specifically for preschoolers to climb, slide, and burn energy during winter weather.",
+      "tags": [],
+      "url": "",
+      "practical": "",
+      "discovered": "2026-12-11",
+      "source": "find",
+      "last_suggested": "2026-12-11",
+      "audience": "family"
     }
   },
   "ledger": [
-    {
-      "date": "2026-09-25",
-      "title": "Plovdiv Book Alley (Алея на книгата)",
-      "category": "event_thisweek",
-      "when": "September 28 – October 4, 2026",
-      "location": "Central Square (Площад Централен), Plovdiv",
-      "url": "",
-      "score": 75,
-      "verdict": "sent",
-      "note": "Confirmed on impressio.bg for September 28 – October 4, 2026."
-    },
-    {
-      "date": "2026-09-25",
-      "title": "Puppet Show: Doctor Dolittle (Доктор Дулитъл)",
-      "category": "event_lookahead",
-      "when": "Sunday, 4 October 2026, 10:30 & 11:45",
-      "location": "State Puppet Theatre, Plovdiv",
-      "url": "",
-      "score": 94,
-      "verdict": "sent",
-      "note": "Confirmed on pptheatre.com for October 4, 2026."
-    },
-    {
-      "date": "2026-09-25",
-      "title": "Musical Fantasy Show: Frozen Heart (Замръзналото сърце)",
-      "category": "event_lookahead",
-      "when": "Sunday, 18 October 2026, 17:00",
-      "location": "SILA Complex, Plovdiv",
-      "url": "",
-      "score": 86,
-      "verdict": "sent",
-      "note": "Confirmed on eventim.bg for October 18, 2026."
-    },
-    {
-      "date": "2026-09-25",
-      "title": "Mustafa Algiyadi – Stand Up Comedy in English",
-      "category": "event_lookahead",
-      "when": "Saturday, 17 October 2026",
-      "location": "Comedy Club Plovdiv, Plovdiv",
-      "url": "",
-      "score": 95,
-      "verdict": "sent",
-      "note": "Confirmed on comedyclub.bg for October 17, 2026."
-    },
-    {
-      "date": "2026-09-25",
-      "title": "Symphony Concert: New Conductors of Europe",
-      "category": "event_this_weekend",
-      "when": "Saturday, 26 September 2026, 19:00",
-      "location": "Boris Hristov House of Culture, Plovdiv",
-      "url": "",
-      "score": 75,
-      "verdict": "sent",
-      "note": "Confirmed on eventim.bg and visitplovdiv.com for September 26, 2026."
-    },
-    {
-      "date": "2026-09-25",
-      "title": "32nd Week of Contemporary Art: 'Bug in Reality' Exhibition",
-      "category": "event_thisweek",
-      "when": "Daily until Friday, 2 October 2026",
-      "location": "City Art Gallery (Temporary Exhibition Halls), 15 Knyaz Alexander I St, Plovdiv",
-      "url": "",
-      "score": 76,
-      "verdict": "sent",
-      "note": "Confirmed on bta.bg and visitplovdiv.com through October 2, 2026."
-    },
-    {
-      "date": "2026-09-25",
-      "title": "GuitArt X Festival 2026 Opening Concert: Tu Le & Samuel Solomon",
-      "category": "event_thisweek",
-      "when": "Thursday, 1 October 2026",
-      "location": "First Studio of Radio Plovdiv, Plovdiv",
-      "url": "",
-      "score": 74,
-      "verdict": "sent",
-      "note": "Confirmed on eventim.bg and guitart.bg for October 1, 2026 at First Studio of Radio Plovdiv."
-    },
-    {
-      "date": "2026-09-25",
-      "title": "Alley of the Book (Алея на книгата) Open-Air Market",
-      "category": "event_thisweek",
-      "when": "Monday, 28 September – Sunday, 4 October 2026",
-      "location": "Central Square (Площад Централен), Plovdiv",
-      "url": "",
-      "score": 70,
-      "verdict": "sent",
-      "note": "Confirmed on impressio.bg for September 28 – October 4, 2026."
-    },
-    {
-      "date": "2026-09-25",
-      "title": "Introduction of Low Emission Zone 'Small Ring' in Central Plovdiv",
-      "category": "civic_notice",
-      "when": "Takes effect Thursday, 1 October 2026 (through 30 April 2027)",
-      "location": "Central District / Small Ring Zone, Plovdiv",
-      "url": "",
-      "score": 90,
-      "verdict": "sent",
-      "note": "Confirmed on plovdiv.bg and marica.bg for October 1, 2026."
-    },
-    {
-      "date": "2026-09-25",
-      "title": "Temporary Traffic Stoppages on Blvd. Shipka and Blvd. Tsar Simeon for Decathlon Color Run",
-      "category": "civic_notice",
-      "when": "Saturday, 26 September 2026, 10:00–13:00",
-      "location": "Blvd. Shipka & Blvd. Tsar Simeon (Trakia District), Plovdiv",
-      "url": "",
-      "score": 72,
-      "verdict": "sent",
-      "note": "Confirmed on plovdiv-news.bg for September 26, 2026."
-    },
-    {
-      "date": "2026-09-25",
-      "title": "Cobblestone Repaving and Parking Disruptions on Prolet Street by Roman Stadium",
-      "category": "civic_notice",
-      "when": "Ongoing",
-      "location": "Prolet Street, Central District, Plovdiv",
-      "url": "",
-      "score": 80,
-      "verdict": "sent",
-      "note": "Could not find specific corroborating source or municipal notice for cobblestone repaving on Prolet Street."
-    },
-    {
-      "date": "2026-09-25",
-      "title": "Construction and Phased Opening of Retail Park Ostromila",
-      "category": "civic_opportunity",
-      "when": "Ongoing commercial development",
-      "location": "146 Dimitar Talev St, Plovdiv",
-      "url": "",
-      "score": 78,
-      "verdict": "sent",
-      "note": "Confirmed on marica.bg for retail park development on Dimitar Talev St."
-    },
-    {
-      "date": "2026-09-25",
-      "title": "Plovdiv Airport Autumn/Winter Direct Scheduled Flights",
-      "category": "civic_opportunity",
-      "when": "Autumn/Winter 2026/2027 schedule active",
-      "location": "Plovdiv Airport (Krumovo), Plovdiv",
-      "url": "",
-      "score": 88,
-      "verdict": "sent",
-      "note": "Confirmed on plovdivairport.com official flight schedule."
-    },
-    {
-      "date": "2026-09-25",
-      "title": "Byala Reka Ecotrail Walk",
-      "category": "evergreen",
-      "when": "Open daily during daylight hours",
-      "location": "Near Kalofer (~50 min drive from Plovdiv)",
-      "url": "",
-      "score": 85,
-      "verdict": "sent",
-      "note": "Safe and scenic walk along sturdy wooden bridges and railings over a mountain river, without dangerous steep cliffs."
-    },
-    {
-      "date": "2026-09-25",
-      "title": "Trakart Cultural Centre",
-      "category": "evergreen",
-      "when": "",
-      "location": "Under the Archaeological Underpass, Plovdiv",
-      "url": "",
-      "score": 60,
-      "verdict": "sent",
-      "note": "Roman mosaics from a late-antique house, shown in situ under the road, plus a glass and antiquities collection."
-    },
     {
       "date": "2026-10-02",
       "title": "Dog Breed Parade (Парад на породите)",
@@ -3538,6 +3397,171 @@
       "score": 60,
       "verdict": "sent",
       "note": "The arthouse cinema — the one local venue likely to screen something subtitled rather than dubbed."
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Puppet Theatre: A Little Star for Christmas (Звездичка за Коледа)",
+      "category": "event_this_weekend",
+      "when": "Saturday, 12 December 2026, 10:30 & 11:45",
+      "location": "State Puppet Theatre Plovdiv, ul. Hristo G. Danov 14, Plovdiv",
+      "url": "",
+      "score": 95,
+      "verdict": "sent",
+      "note": "Confirmed on pptheatre.com and grabo.bg."
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Christmas in Plovdiv Festival & Central Market",
+      "category": "event_this_weekend",
+      "when": "Saturday & Sunday, 12-13 December 2026, 10:00–22:00 (Santa meet on Sunday at 16:00)",
+      "location": "Central Square (площад „Централен“), Plovdiv",
+      "url": "",
+      "score": 92,
+      "verdict": "sent",
+      "note": "Confirmed on plovdivlive.bg and opoznaiplovdiv.bg."
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Zapaden District Christmas Festival & Workshops",
+      "category": "event_this_weekend",
+      "when": "Saturday & Sunday, 12-13 December 2026, daytime",
+      "location": "Garnizonna Furna Park, Zapaden District, Plovdiv",
+      "url": "",
+      "score": 88,
+      "verdict": "sent",
+      "note": "Confirmed on trafficnews.bg and marica.bg."
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Charity Christmas Morning Concert: Plovdiv Choral Society & Art Voice Centre",
+      "category": "event_this_weekend",
+      "when": "Saturday, 12 December 2026, 11:00",
+      "location": "Boris Hristov House of Culture, Plovdiv",
+      "url": "",
+      "score": 82,
+      "verdict": "sent",
+      "note": "Confirmed on domborishristov.bg and plovdiv.bg."
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Lambe-Lambe Peep-Box Theatre: A Moment of Christmas (Миг от Коледа)",
+      "category": "event_thisweek",
+      "when": "Monday to Friday, 14-18 December 2026, slots from 16:30",
+      "location": "State Puppet Theatre Stara Zagora, ul. General Gurko 46, Stara Zagora",
+      "url": "",
+      "score": 78,
+      "verdict": "sent",
+      "note": "Confirmed on pierrot-bg.com (State Puppet Theatre Stara Zagora)."
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Pazardzhik Festive Square & Island Park Trip",
+      "category": "event_lookahead",
+      "when": "Daily through late December 2026, daytime",
+      "location": "Konstantin Velichkov Square & Island Park, Pazardzhik",
+      "url": "",
+      "score": 85,
+      "verdict": "sent",
+      "note": "Confirmed on pz-info.bg and Pazardzhik municipal announcements."
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Society of Plovdiv Artists Annual Exhibition 2026",
+      "category": "event_this_weekend",
+      "when": "Daily through 13 January 2027",
+      "location": "Exhibition Hall '2019' (City Art Gallery), ul. William Gladstone 32, Central Plovdiv",
+      "url": "",
+      "score": 75,
+      "verdict": "sent",
+      "note": "Confirmed on bta.bg and visitplovdiv.com."
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Christmas Concert of the Vienna Schönbrunn Orchestra",
+      "category": "event_thisweek",
+      "when": "Wednesday, 16 December 2026 at 19:30",
+      "location": "Complex S.I.L.A., ul. Trakia 50, Plovdiv",
+      "url": "",
+      "score": 80,
+      "verdict": "sent",
+      "note": "Confirmed on eventim.bg and visitplovdiv.com."
+    },
+    {
+      "date": "2026-12-11",
+      "title": "European CEV Cup Volleyball: Maritsa Plovdiv vs. Vandœuvre Nancy",
+      "category": "event_thisweek",
+      "when": "Wednesday, 16 December 2026",
+      "location": "Kolodruma Arena, bul. Naycho Tsanov, Plovdiv",
+      "url": "",
+      "score": 75,
+      "verdict": "sent",
+      "note": "Confirmed on volleymaritza.bg and bntnews.bg."
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Nikolay Kuznetsov – Solo Piano Recital",
+      "category": "event_lookahead",
+      "when": "Friday, 8 January 2027 at 20:00",
+      "location": "Boris Hristov House of Culture, ul. William Gladstone 15, Central Plovdiv",
+      "url": "",
+      "score": 80,
+      "verdict": "sent",
+      "note": "Confirmed on eventim.bg and bta.bg."
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Maritsa 2030: Public Urbanism Forum on the Future of the Maritsa River",
+      "category": "civic_notice",
+      "when": "Friday, 18 December 2026 (09:30–14:50)",
+      "location": "Boris Hristov House of Culture (Large Conference Hall), ul. William Gladstone 15, Plovdiv",
+      "url": "",
+      "score": 75,
+      "verdict": "sent",
+      "note": "Confirmed on plovdiv.bg and podtepeto.com."
+    },
+    {
+      "date": "2026-12-11",
+      "title": "BDZ timetable overhaul introduces fast morning express rail link to Sofia",
+      "category": "civic_opportunity",
+      "when": "Takes effect Sunday, 13 December 2026",
+      "location": "Plovdiv Central Railway Station, Plovdiv",
+      "url": "",
+      "score": 80,
+      "verdict": "sent",
+      "note": "Confirmed on bdz.bg and btvnovinite.bg."
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Krumovo Aviation Museum",
+      "category": "evergreen",
+      "when": "Wednesday to Sunday, 09:00–16:30",
+      "location": "Plovdiv Airport Complex, Krumovo",
+      "url": "",
+      "score": 90,
+      "verdict": "sent",
+      "note": "Spacious, secure outdoor airpark just 15 minutes away where a preschooler can roam freely and marvel at real historic planes and helicopters."
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Bubbu Bear Children's Center & Play Zone",
+      "category": "evergreen",
+      "when": "Saturday & Sunday, 10:00–23:00 (Weekdays from 12:00)",
+      "location": "Bubbu Bear, Plovdiv",
+      "url": "",
+      "score": 85,
+      "verdict": "sent",
+      "note": "A dependable, safe play facility designed specifically for preschoolers to climb, slide, and burn energy during winter weather."
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Bunardzhik Hill Sunset Viewpoint",
+      "category": "evergreen",
+      "when": "Always accessible (best at sunset)",
+      "location": "Bunardzhik Hill (Alyosha Hill), Central Plovdiv",
+      "url": "",
+      "score": 85,
+      "verdict": "sent",
+      "note": "Paved, walkable central climb with panoramic views over the Thracian plain; entirely self-guided and non-verbal."
     }
   ]
 }
