@@ -1,4 +1,4 @@
-# Weekend Concierge Memory — updated 2026-12-11
+# Weekend Concierge Memory — updated 2026-12-18
 
 ## Evergreen Catalog (96 entries)
 
@@ -25,9 +25,9 @@ Spacious, secure open-air grounds with real airplanes and helicopters where a pr
 _Source: find_
 
 ### Aviation Museum Krumovo (Музей на авиацията)
-**Location:** Krumovo Airport grounds (~15 min drive from Plovdiv)
-**Discovered:** 2026-10-02 &nbsp; **Last suggested:** 2026-10-02
-Dozens of full-size vintage airplanes and helicopters scattered across flat, open outdoor grounds where a toddler can wander freely.
+**Location:** Krumovo Airport Grounds (~15-20 min drive)
+**Discovered:** 2026-10-02 &nbsp; **Last suggested:** 2026-12-18
+Dozens of full-size vintage airplanes and helicopters scattered across flat, open outdoor grounds where a preschooler can wander freely.
 _Source: find_
 
 ### Aviation Museum Krumovo Excursion
@@ -662,7 +662,7 @@ _Source: research_
 
 ### Tsar Simeon's Garden & Singing Fountains
 **Location:** Plovdiv / central, walkable
-**Discovered:** 2026-08-11 &nbsp; **Last suggested:** never
+**Discovered:** 2026-08-11 &nbsp; **Last suggested:** 2026-12-18
 The big central park, with an evening light-and-music fountain show in the warmer months.
 **Practical:** Fountain shows run seasonally after dark; the garden itself is open year-round.
 _Tags: outdoor, free, central, evening_
@@ -686,6 +686,25 @@ _Source: research_
 
 ## Suggestion Ledger (200 entries)
 
+- ✅ 2026-12-18 | Puppet Play: "Pin and Polly's Christmas" (Коледата на Пин и Поли) | event_this_weekend | Saturday, 10:30 & 11:45 | sent score=92 — Confirmed on pptheatre.com and entase.to.
+- ✅ 2026-12-18 | Winter Chalet Opening at ZooCafe LION & Regional Natural History Museum | event_this_weekend | Saturday & Sunday, 09:00–20:00 | sent score=95 — Confirmed on plovdiv.bg and rnhm.org.
+- ✅ 2026-12-18 | Puppet Play: "What is Christmas?" (Какво е Коледа?) | event_this_weekend | Saturday, 11:00 | sent score=88 — Confirmed on entase.com and podtepeto.com.
+- ✅ 2026-12-18 | Children's Musical: "Beard Glue" (Лепило за брада) | event_this_weekend | Saturday, 17:00 | sent score=84 — Confirmed on operaplovdiv.bg and eventim.bg.
+- ✅ 2026-12-18 | Kapana Christmas Market (Коледен базар Капана) | event_this_weekend | Saturday & Sunday, 10:00–21:00 | sent score=86 — Confirmed on kapana.eu and marica.bg.
+- ✅ 2026-12-18 | Christmas Under the Birches Festival (Коледа под Брезите) | event_this_weekend | Saturday & Sunday, 10:00–19:00 | sent score=82 — Confirmed on south-plovdiv.bg and marica.bg.
+- ✅ 2026-12-18 | Puppet Premiere: "Legend of the Christmas Tree" (Легенда за коледната елха) | event_this_weekend | Sunday, 11:00 | sent score=80 — Confirmed on starazagora.bg and pierrot-bg.com.
+- · 2026-12-18 | Ballet: "The Nutcracker" (Лешникотрошачката) | event_thisweek | Tuesday, 19:00 | skipped score=72 — dropped: venue cap (2/venue); Confirmed on operaplovdiv.bg and eventim.bg.
+- ✅ 2026-12-18 | The Nutcracker – Abridged Children's Ballet | event_lookahead | Saturday, 9 January 2027, 11:00 & 17:00 | sent score=94 — Confirmed on operaplovdiv.bg and grabo.bg.
+- ✅ 2026-12-18 | Premiere Screenings: 'Dune: Part Three' in Original English Audio | event_this_weekend | Saturday & Sunday, 19-20 December 2026 (multiple daily showtimes) | sent score=76 — Confirmed on warnerbros.com and cinemacity.bg.
+- ✅ 2026-12-18 | ICE PARK Plovdiv: Central Open-Air Ice Rink | event_this_weekend | Daily through 17 January 2027, 10:00–22:00 | sent score=74 — Confirmed on icepark.bg and plovdiv.bg.
+- ✅ 2026-12-18 | Graphic Art Exhibition: 'The Quiet Co-Author' (Works from Spas Halachev's Collection) | event_this_weekend | Saturday, 19 December 2026 onwards (opening hours 11:00–19:00) | sent score=72 — Confirmed on abrisgallery.com and kapana.bg.
+- ✅ 2026-12-18 | Tchaikovsky's 'The Nutcracker' Ballet by Plovdiv State Opera | event_thisweek | Tuesday, 22 December 2026 at 19:00 | sent score=70 — Confirmed on operaplovdiv.bg and eventim.bg.
+- ✅ 2026-12-18 | XMAS Techno Night: Christian Craken, Vasco UG & Chris Bau | event_thisweek | Friday, 25 December 2026 at 23:00 | sent score=78 — Confirmed on bilet.bg and allevents.in.
+- ✅ 2026-12-18 | Low Emission Zone ('Small Ring') Driving Restrictions in Central Plovdiv | civic_opportunity | In effect daily through 30 April 2027 | sent score=90 — Confirmed on plovdiv.bg and bta.bg.
+- ✅ 2026-12-18 | Plovdiv Airport Network Expansion: Daily London Flights & Resumed Tel Aviv Route | civic_opportunity | Active throughout the winter flight schedule | sent score=95 — Confirmed on plovdivairport.com and marica.bg.
+- ✅ 2026-12-18 | Expanded IKEA Store and Showroom at Plovdiv Plaza Mall | civic_opportunity | Newly opened, permanent | sent score=85 — Confirmed on ikea.bg and plovdivplaza.bg.
+- ✅ 2026-12-18 | Aviation Museum Krumovo (Музей на авиацията) | evergreen | Wednesday to Sunday, 09:00–16:30 | sent score=88 — Dozens of full-size vintage airplanes and helicopters scattered across flat, open outdoor grounds…
+- ✅ 2026-12-18 | Tsar Simeon's Garden & Singing Fountains | evergreen |  | sent score=60 — The big central park, with an evening light-and-music fountain show in the warmer months.
 - ✅ 2026-12-11 | Puppet Theatre: A Little Star for Christmas (Звездичка за Коледа) | event_this_weekend | Saturday, 12 December 2026, 10:30 & 11:45 | sent score=95 — Confirmed on pptheatre.com and grabo.bg.
 - ✅ 2026-12-11 | Christmas in Plovdiv Festival & Central Market | event_this_weekend | Saturday & Sunday, 12-13 December 2026, 10:00–22:00 (Santa meet on Sunday at 16:00) | sent score=92 — Confirmed on plovdivlive.bg and opoznaiplovdiv.bg.
 - ✅ 2026-12-11 | Zapaden District Christmas Festival & Workshops | event_this_weekend | Saturday & Sunday, 12-13 December 2026, daytime | sent score=88 — Confirmed on trafficnews.bg and marica.bg.
@@ -717,23 +736,4 @@ _Source: research_
 - ✅ 2026-12-04 | Annual Survey & Exhibition of the Society of Plovdiv Artists | event_thisweek | Thursday, December 10, opening at 18:00 (runs through January 13, 2027) | sent score=76 — Confirmed on bta.bg and visitplovdiv.com.
 - ✅ 2026-12-04 | Retrospective Art Exhibition: 'INTERSTITIUM' by Rumen Chitov | event_thisweek | Daily through Thursday, December 31 | sent score=75 — Confirmed on visitplovdiv.com and bta.bg.
 - ✅ 2026-12-04 | Vienna Schönbrunn Orchestra Christmas Concert | event_lookahead | Wednesday, December 16, 19:30 | sent score=78 — Confirmed on eventim.bg and kadekoga.bg.
-- ✅ 2026-12-04 | Chamber Concert 'Love Magic 2' at the Early Christian Basilica | event_lookahead | Thursday, December 17, 19:00 | sent score=80 — Confirmed on eventim.bg and visitplovdiv.com.
-- ✅ 2026-12-04 | Temporary Closure of bul. 'Ruski' for Film Production | civic_notice | Saturday, December 5, 13:00–15:30 | sent score=90 — Confirmed on podtepeto.com.
-- ✅ 2026-12-04 | Matchday Crowds & Lauta Traffic Gridlock: Lokomotiv Plovdiv vs. Levski Sofia | civic_notice | Sunday, December 6, kickoff 15:15 (disruptions 13:00–18:00) | sent score=80 — Confirmed on bta.bg and lokomotivpd.com.
-- ✅ 2026-12-04 | Vehicle Access Retained: Postponement of ul. 'Ivan Vazov' Pedestrianisation | civic_notice | Effective through January 4, 2027 | sent score=75 — Confirmed on plovdiv.bg and trafficnews.bg.
-- ✅ 2026-12-04 | Municipal Fleet Modernisation: 20 New Electric Buses Selected for Ecobus | civic_opportunity | Contract awarded early December 2026 | sent score=78 — Confirmed on vplovdiv.com and podtepeto.com.
-- ✅ 2026-12-04 | Aviation Museum Krumovo Outing | evergreen | Wednesday–Sunday, 09:00–16:30 | sent score=90 — A quick 15-minute drive from Plovdiv offering open green airfields where a 4-year-old can safely…
-- ✅ 2026-12-04 | Dom na Kinoto Plovdiv | evergreen |  | sent score=60 — The arthouse cinema — the one local venue likely to screen something subtitled rather than dubbed.
-- ✅ 2026-11-27 | Puppet Show: Kose Bose (Косе Босе) | event_this_weekend | Sunday, 10:30 & 11:45 | sent score=95 — Confirmed on pptheatre.com and grabo.bg.
-- ✅ 2026-11-27 | Puppet Play: Grandpa's Mitten (Дядовата ръкавичка) | event_this_weekend | Saturday, 11:00 | sent score=88 — Confirmed on kupibileti.bg and theatrepazardzhik.com; venue is ~35 minutes from Plovdiv.
-- ✅ 2026-11-27 | 'Christmas in Plovdiv' Open-Air Holiday Fair | event_this_weekend | Daily, 10:00-22:00 | sent score=90 — Confirmed on marica.bg and vplovdiv.com.
-- ✅ 2026-11-27 | Plovdiv Christmas Tree Illumination Ceremony | event_thisweek | Tuesday, 18:00 | sent score=86 — Confirmed on marica.bg and plovdivmedia.bg.
-- · 2026-11-27 | Puppet Show: Who Am I? (Кой съм аз?) | event_thisweek | Tuesday, 10:30 | skipped score=85 — dropped: venue cap (2/venue); Confirmed on pptheatre.com and entase.com.
-- ✅ 2026-11-27 | 'Tesserae: Layers of Time' Family Heritage Festival | event_lookahead | December 4–6, 2026 | sent score=84 — Confirmed on marica.bg and podtepeto.com.
-- ✅ 2026-11-27 | Holiday Puppet Show: Super Snezhko and the Christmas Spirit | event_lookahead | Saturday, 10:30 & 11:45 | sent score=94 — Confirmed on pptheatre.com and grabo.bg.
-- ✅ 2026-11-27 | Puppet Play: Pulling the Giant Turnip (Дядо вади ряпа) | event_lookahead | Saturday, 11:00 | sent score=85 — Confirmed on kupibileti.bg; venue is ~35 minutes from Plovdiv.
-- ✅ 2026-11-27 | Children's Black & White Christmas Fest | event_lookahead | Saturday, 16:00 | sent score=81 — Confirmed on bnrnews.bg and kupibileti.bg.
-- ✅ 2026-11-27 | Saké @ International Fair Headlined by Innellea | event_this_weekend | Saturday, 28 November 2026, 22:00 | sent score=82 — Confirmed on eventim.bg and visitplovdiv.com.
-- ✅ 2026-11-27 | Christmas in Plovdiv Holiday Market & Tangra Live Open-Air Concert | event_this_weekend | Saturday, 28 November 2026 (fair open daily 10:00–22:00) | sent score=76 — Confirmed on marica.bg and dir.bg.
-- ✅ 2026-11-27 | National Ballet of Georgia Sukhishvili | event_thisweek | Friday, 4 December 2026, 20:00 | sent score=84 — Confirmed on eventim.bg and grabo.bg.
 _... and 150 earlier entries_

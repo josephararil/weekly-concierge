@@ -1,59 +1,68 @@
-# Weekend Concierge — 2026-12-11
+# Weekend Concierge — 2026-12-18
 
-**Subject:** [concierge] Puppets, festive squares, and Strauss waltzes for the week
+**Subject:** [concierge] Winter chalets, puppet tales, and Dune on the big screen: this week in Plovdiv
 
 **Weather:**
 
-- Sat (2026-12-12): slight rain, -0.7-6.1°C (feels -3.5-0.7°C), 76% humidity, 72% cloud cover, 100% chance of rain
-- Sun (2026-12-13): overcast, 0.3-7.3°C (feels -4.8-2.4°C), 61% humidity, 13% cloud cover, 0% chance of rain
-- Mon (2026-12-14): overcast, -1.8-4.5°C (feels -4.7-2.0°C), 77% humidity, 92% cloud cover, 3% chance of rain
-- Tue (2026-12-15): slight rain, 2.0-8.4°C (feels -1.7-3.1°C), 70% humidity, 72% cloud cover, 18% chance of rain
-- Wed (2026-12-16): partly cloudy, -1.0-5.3°C (feels -4.2-2.5°C), 70% humidity, 22% cloud cover, 5% chance of rain
-- Thu (2026-12-17): slight rain, -1.0-4.0°C (feels -4.5-1.5°C), 80% humidity, 87% cloud cover, 0% chance of rain
-- Fri (2026-12-18): overcast, 1.6-3.5°C (feels -0.9-1.0°C), 88% humidity, 98% cloud cover, 0% chance of rain
+- Sat (2026-12-19): fog, -5.6-2.3°C (feels -8.6-0.0°C), 98% humidity, 98% cloud cover, 0% chance of rain
+- Sun (2026-12-20): fog, -3.0-5.3°C (feels -5.8-3.2°C), 93% humidity, 75% cloud cover, 0% chance of rain
+- Mon (2026-12-21): fog, -1.7-7.9°C (feels -4.5-6.3°C), 91% humidity, 84% cloud cover, 3% chance of rain
+- Tue (2026-12-22): fog, 2.7-12.5°C (feels 0.8-11.5°C), 93% humidity, 76% cloud cover, 5% chance of rain
+- Wed (2026-12-23): fog, 2.1-9.8°C (feels -0.3-8.8°C), 96% humidity, 97% cloud cover, 15% chance of rain
+- Thu (2026-12-24): slight rain, 4.7-7.7°C (feels 2.7-6.8°C), 98% humidity, 100% cloud cover, 69% chance of rain
+- Fri (2026-12-25): slight rain, 5.2-8.6°C (feels 4.2-6.6°C), 92% humidity, 89% cloud cover, 66% chance of rain
 
-_16 candidate(s) considered · 15 sent._
-- SKEPTIC source audit: 58 grounding source(s) across 34 domain(s) (allevents.in, bdz.bg, bnrnews.bg, bntnews.bg, bta.bg, btvnovinite.bg, dir.bg, domborishristov.bg, eventim.bg, festivali.eu, focus-news.net, garga.me, golden-sands-tickets.com, grabo.bg, kadekoga.bg, marica.bg, mypz.bg, myve.bg, novinata.bg, opoznaiplovdiv.bg, orelmedia.bg, pa-media.net, pierrot-bg.com, plovdiv.bg, plovdivartistsociety.com, plovdivlive.bg, plovdivonline.bg, podtepeto.com, pptheatre.com, sofiastage.com, starazagora24.bg, trafficnews.bg, visitplovdiv.com, youtube.com). Of 13 verdict(s) making a source claim: 11 cited a returned domain, 2 cited only domains the search never returned, 0 were verified without naming any domain.
+_21 candidate(s) considered · 18 sent._
+- SKEPTIC source audit: 81 grounding source(s) across 52 domain(s) (abrisgallery.com, allevents.in, bilet.bg, boulevardbulgaria.bg, bta.bg, cityguide.bg, dizzyriders.bg, dolap.bg, entase.com, eventail.bg, eventim.bg, fandango.com, fandom.com, grabo.bg, gustomedia.bg, handmasters.bg, icepark.bg, ikea.bg, infoz.bg, kafene.bg, kapana.bg, kapana.eu, kmeta.bg, kulturnomie.com, mandatnews.bg, marica.bg, mediapool.bg, newslife.bg, onhuddle.co, operaplovdiv.bg, operasz.bg, opoznaiplovdiv.bg, pierrot-bg.com, plays.bg, plovdiv.bg, plovdiv.events, plovdivairport.com, plovdivdaily.bg, plovdivplaza.bg, podtepeto.com, pptheatre.com, rnhm.org, sdeteto.com, sofiastage.com, south-plovdiv.bg, starazagora.bg, topnovini.com, visitplovdiv.com, visitstarazagora.bg, wikipedia.org, youtube.com, zadeteto.bg). Of 19 verdict(s) making a source claim: 18 cited a returned domain, 1 cited only domains the search never returned, 0 were verified without naming any domain.
+- HARVEST: structured parser returned 0 items for ticketbg -- check whether the site's markup changed
 
 ## Sent this run
-### Family events (6)
-- **Puppet Theatre: A Little Star for Christmas (Звездичка за Коледа)** (event_this_weekend, Saturday, 12 December 2026, 10:30 & 11:45, State Puppet Theatre Plovdiv, ul. Hristo G. Danov 14, Plovdiv) — An enchanting, gentle holiday puppet show designed specifically for preschoolers about two forest creatures helping a fallen star.
-- **Christmas in Plovdiv Festival & Central Market** (event_this_weekend, Saturday & Sunday, 12-13 December 2026, 10:00–22:00 (Santa meet on Sunday at 16:00), Central Square (площад „Централен“), Plovdiv) — Features festive wooden chalets, a two-story carousel, gentle dry-sledding hill for kids, and a special meet-and-greet with Santa on Sunday afternoon.
-- **Zapaden District Christmas Festival & Workshops** (event_this_weekend, Saturday & Sunday, 12-13 December 2026, daytime, Garnizonna Furna Park, Zapaden District, Plovdiv) — Cozy neighborhood festival featuring interactive children's craft workshops, live brass music, holiday treats, and an appearance by Santa Claus in an open park setting.
-- **Pazardzhik Festive Square & Island Park Trip** (event_lookahead, Daily through late December 2026, daytime, Konstantin Velichkov Square & Island Park, Pazardzhik) — Pair the festive holiday wooden market stalls on Pazardzhik's main pedestrian square with a daytime walk around the beloved Island Park playground and small animal enclosures.
-- **Charity Christmas Morning Concert: Plovdiv Choral Society & Art Voice Centre** (event_this_weekend, Saturday, 12 December 2026, 11:00, Boris Hristov House of Culture, Plovdiv) — A daylight family matinee featuring joyful choral singing by children and youth choirs, easy to attend without disrupting toddler nap times.
-- **Lambe-Lambe Peep-Box Theatre: A Moment of Christmas (Миг от Коледа)** (event_thisweek, Monday to Friday, 14-18 December 2026, slots from 16:30, State Puppet Theatre Stara Zagora, ul. General Gurko 46, Stara Zagora) — A magical, interactive box-puppet experience tailored for children 3+ where kids peek through miniature viewports into illuminated holiday scenes.
-### Adult events (4)
-- **Christmas Concert of the Vienna Schönbrunn Orchestra** (event_thisweek, Wednesday, 16 December 2026 at 19:30, Complex S.I.L.A., ul. Trakia 50, Plovdiv) — Touring Viennese classical ensemble performing traditional Strauss and Mozart winter repertoire; fully instrumental with zero language barrier.
-- **Nikolay Kuznetsov – Solo Piano Recital** (event_lookahead, Friday, 8 January 2027 at 20:00, Boris Hristov House of Culture, ul. William Gladstone 15, Central Plovdiv) — Monte Carlo Piano Masters Grand Prix winner performing a solo classical programme downtown; strictly instrumental.
-- **Society of Plovdiv Artists Annual Exhibition 2026** (event_this_weekend, Daily through 13 January 2027, Exhibition Hall '2019' (City Art Gallery), ul. William Gladstone 32, Central Plovdiv) — Premier annual salon of 140 paintings and sculptures by regional artists at the central municipal gallery; entirely visual with no spoken Bulgarian required.
-- **European CEV Cup Volleyball: Maritsa Plovdiv vs. Vandœuvre Nancy** (event_thisweek, Wednesday, 16 December 2026, Kolodruma Arena, bul. Naycho Tsanov, Plovdiv) — Plovdiv's 10-time national champion women's volleyball team hosts French Ligue A club Vandœuvre Nancy in European knockout play; premier spectator sport with no language barrier.
-### Good to know — civic (2)
-- **BDZ timetable overhaul introduces fast morning express rail link to Sofia** (civic_opportunity, Takes effect Sunday, 13 December 2026, Plovdiv Central Railway Station, Plovdiv) — Durable nationwide rail schedule revamp introducing Train 102 departing Plovdiv at 07:05 to Sofia in just over two hours, plus direct regional connections to Peshtera and Sliven.
-- **Maritsa 2030: Public Urbanism Forum on the Future of the Maritsa River** (civic_notice, Friday, 18 December 2026 (09:30–14:50), Boris Hristov House of Culture (Large Conference Hall), ul. William Gladstone 15, Plovdiv) — Major open civic forum bringing municipal planners and architects together to debate redevelopment plans and public park access along the river corridor.
-### Family evergreens (2)
-- **Krumovo Aviation Museum** (evergreen, Wednesday to Sunday, 09:00–16:30, Plovdiv Airport Complex, Krumovo) — Spacious, secure outdoor airpark just 15 minutes away where a preschooler can roam freely and marvel at real historic planes and helicopters.
-- **Bubbu Bear Children's Center & Play Zone** (evergreen, Saturday & Sunday, 10:00–23:00 (Weekdays from 12:00), Bubbu Bear, Plovdiv) — A dependable, safe play facility designed specifically for preschoolers to climb, slide, and burn energy during winter weather.
+### Family events (8)
+- **Winter Chalet Opening at ZooCafe LION & Regional Natural History Museum** (event_this_weekend, Saturday & Sunday, 09:00–20:00, Regional Natural History Museum, ul. Hristo G. Danov 36, Plovdiv) — Pairs a visit to the family's favorite natural history and aquarium displays with an outdoor winter chalet beside Dondukov Garden.
+- **The Nutcracker – Abridged Children's Ballet** (event_lookahead, Saturday, 9 January 2027, 11:00 & 17:00, Boris Hristov House of Culture, Plovdiv) — A shortened morning production of the classic ballet designed specifically for preschoolers by Opera Plovdiv.
+- **Puppet Play: "Pin and Polly's Christmas" (Коледата на Пин и Поли)** (event_this_weekend, Saturday, 10:30 & 11:45, State Puppet Theatre Plovdiv, ul. Hristo G. Danov 14, Plovdiv) — A holiday puppet show crafted specifically for early preschoolers with gentle pacing and minimal spoken dialogue.
+- **Puppet Play: "What is Christmas?" (Какво е Коледа?)** (event_this_weekend, Saturday, 11:00, Chameleon Children's Theatre, ul. Ekzarh Yosif 16, Plovdiv) — An intimate, sensory puppet performance introducing holiday wonders at an easy pace for a 4-year-old.
+- **Kapana Christmas Market (Коледен базар Капана)** (event_this_weekend, Saturday & Sunday, 10:00–21:00, Overpass over Gladstone Street & Kapana District, Plovdiv) — Pedestrian-friendly holiday market with colorful lights, artisanal sweets, wooden toys, and festive photo displays.
+- **Children's Musical: "Beard Glue" (Лепило за брада)** (event_this_weekend, Saturday, 17:00, Boris Hristov House of Culture, Plovdiv) — A family musical produced by Opera Plovdiv filled with upbeat songs and holiday fun suited for young youngsters.
+- **Christmas Under the Birches Festival (Коледа под Брезите)** (event_this_weekend, Saturday & Sunday, 10:00–19:00, Belite Brezi Park, Yuzhen District, Plovdiv) — A neighborhood park fair offering daytime festive stalls and space for children to play outdoors away from heavy crowds.
+- **Puppet Premiere: "Legend of the Christmas Tree" (Легенда за коледната елха)** (event_this_weekend, Sunday, 11:00, State Puppet Theatre Stara Zagora, ul. Gen. Gurko 46, Stara Zagora) — A morning puppet staging dramatizing the story of holiday fir trees, within an easy one-hour highway drive.
+### Adult events (5)
+- **XMAS Techno Night: Christian Craken, Vasco UG & Chris Bau** (event_thisweek, Friday, 25 December 2026 at 23:00, Plovdiv Event Center, Plovdiv) — Underground electronic and minimal techno club night headlined by producer Christian Craken; non-verbal music event.
+- **Premiere Screenings: 'Dune: Part Three' in Original English Audio** (event_this_weekend, Saturday & Sunday, 19-20 December 2026 (multiple daily showtimes), Cinema City, Mall Plovdiv, ul. Perushtitsa 8, Plovdiv) — Major sci-fi release shown in IMAX with original English audio soundtrack and Bulgarian subtitles.
+- **ICE PARK Plovdiv: Central Open-Air Ice Rink** (event_this_weekend, Daily through 17 January 2027, 10:00–22:00, Central Square (pl. Tsentralen), Plovdiv) — Large central outdoor rink setup on Central Square, active through January; visual and physical recreation with no language barrier.
+- **Graphic Art Exhibition: 'The Quiet Co-Author' (Works from Spas Halachev's Collection)** (event_this_weekend, Saturday, 19 December 2026 onwards (opening hours 11:00–19:00), Abris Graphic Gallery, Plovdiv) — Showcase of rare prints and graphic works by leading Bulgarian masters (Dimitar Kirov, Yasen Gyuzelev); purely visual art.
+- **Tchaikovsky's 'The Nutcracker' Ballet by Plovdiv State Opera** (event_thisweek, Tuesday, 22 December 2026 at 19:00, City House of Culture 'Boris Hristov', ul. Gladstone 15, Plovdiv) — Full classical staging with live orchestra and ballet corps; completely non-verbal classical performance.
+### Good to know — civic (3)
+- **Plovdiv Airport Network Expansion: Daily London Flights & Resumed Tel Aviv Route** (civic_opportunity, Active throughout the winter flight schedule, Plovdiv Airport (PDV), Krumovo) — Durable international connectivity update; direct London frequencies increased to daily alongside restored commercial routes.
+- **Low Emission Zone ('Small Ring') Driving Restrictions in Central Plovdiv** (civic_opportunity, In effect daily through 30 April 2027, Central Plovdiv (perimeter: Blvd Ruski, Blvd Tsar Boris III Obedinitel, Blvd Hristo Botev, Blvd Shesti Septemvri)) — Directly impacts driving and parking in the central urban core for vehicles registered under eco-groups 1 and 2 during winter months.
+- **Expanded IKEA Store and Showroom at Plovdiv Plaza Mall** (civic_opportunity, Newly opened, permanent, Plovdiv Plaza Mall, ul. Dr. Georgi Stranski 3, Plovdiv) — Major household retail upgrade in east Plovdiv, doubling in-store inventory and available homeware range.
+### Family evergreens (1)
+- **Aviation Museum Krumovo (Музей на авиацията)** (evergreen, Wednesday to Sunday, 09:00–16:30, Krumovo Airport Grounds (~15-20 min drive)) — Dozens of full-size vintage airplanes and helicopters scattered across flat, open outdoor grounds where a preschooler can wander freely.
 ### Adult evergreens (1)
-- **Bunardzhik Hill Sunset Viewpoint** (evergreen, Always accessible (best at sunset), Bunardzhik Hill (Alyosha Hill), Central Plovdiv) — Paved, walkable central climb with panoramic views over the Thracian plain; entirely self-guided and non-verbal.
+- **Tsar Simeon's Garden & Singing Fountains** (evergreen, , Plovdiv) — The big central park, with an evening light-and-music fountain show in the warmer months.
 
-_1 of 15 sent item(s) have a skeptic source claim that failed the audit (`SRC:` tags below): Pazardzhik Festive Square & Island Park Trip._
+_1 of 18 sent item(s) have a skeptic source claim that failed the audit (`SRC:` tags below): Premiere Screenings: 'Dune: Part Three' in Original English Audio._
 
 ## All candidates
 _Sorted by score. `fit=` names the field each candidate was actually judged on, with the floor that rejected it where one did. `UNVERIFIED` means the skeptic found no corroborating source — it is a warning, not a rejection. `SRC:unsourced` means the skeptic's note names only domains its own web search never returned; `SRC:no-domain` means it claimed verification without naming one. Both are warnings, not rejections._
-- #1 [sent] Puppet Theatre: A Little Star for Christmas (Звездичка за Коледа) (family/event_this_weekend, family_fit=95, floor 50) — Confirmed on pptheatre.com and grabo.bg.
-- #2 [sent] Christmas in Plovdiv Festival & Central Market (family/event_this_weekend, family_fit=92, floor 50) — Confirmed on plovdivlive.bg and opoznaiplovdiv.bg.
-- #7 [sent] Krumovo Aviation Museum (family/evergreen, family_fit=90, exempt) — catalog evergreen
-- #3 [sent] Zapaden District Christmas Festival & Workshops (family/event_this_weekend, family_fit=88, floor 50) — Confirmed on trafficnews.bg and marica.bg.
-- #6 [sent] `SRC:unsourced` Pazardzhik Festive Square & Island Park Trip (family/event_lookahead, family_fit=85, floor 50) — Confirmed on pz-info.bg and Pazardzhik municipal announcements.
-- #8 [sent] Bubbu Bear Children's Center & Play Zone (family/evergreen, family_fit=85, exempt) — catalog evergreen
-- #13 [sent] Bunardzhik Hill Sunset Viewpoint (adult/evergreen, adult_fit=85, exempt) — catalog evergreen
-- #14 [kill] `UNVERIFIED` `SRC:unsourced` Vehicular road closure on ul. Graf Ignatiev due to hazard clearing (adult/civic_notice, civic_value=85, floor 55) — Road hazard clearing on ul. Graf Ignatiev was resolved on 3–4 December 2026 per plovdiv24.bg; no active closure exists.
-- #4 [sent] Charity Christmas Morning Concert: Plovdiv Choral Society & Art Voice Centre (family/event_this_weekend, family_fit=82, floor 50) — Confirmed on domborishristov.bg and plovdiv.bg.
-- #10 [sent] Christmas Concert of the Vienna Schönbrunn Orchestra (adult/event_thisweek, adult_fit=80, floor 70) — Confirmed on eventim.bg and visitplovdiv.com.
-- #12 [sent] Nikolay Kuznetsov – Solo Piano Recital (adult/event_lookahead, adult_fit=80, floor 70) — Confirmed on eventim.bg and bta.bg.
-- #16 [sent] BDZ timetable overhaul introduces fast morning express rail link to Sofia (adult/civic_opportunity, civic_value=80, floor 75) — Confirmed on bdz.bg and btvnovinite.bg.
-- #5 [sent] Lambe-Lambe Peep-Box Theatre: A Moment of Christmas (Миг от Коледа) (family/event_thisweek, family_fit=78, floor 50) — Confirmed on pierrot-bg.com (State Puppet Theatre Stara Zagora).
-- #9 [sent] Society of Plovdiv Artists Annual Exhibition 2026 (adult/event_this_weekend, adult_fit=75, floor 70) — Confirmed on bta.bg and visitplovdiv.com.
-- #11 [sent] European CEV Cup Volleyball: Maritsa Plovdiv vs. Vandœuvre Nancy (adult/event_thisweek, adult_fit=75, floor 70) — Confirmed on volleymaritza.bg and bntnews.bg.
-- #15 [sent] Maritsa 2030: Public Urbanism Forum on the Future of the Maritsa River (adult/civic_notice, civic_value=75, floor 55) — Confirmed on plovdiv.bg and podtepeto.com.
+- #2 [sent] Winter Chalet Opening at ZooCafe LION & Regional Natural History Museum (family/event_this_weekend, family_fit=95, floor 50) — Confirmed on plovdiv.bg and rnhm.org.
+- #15 [sent] Plovdiv Airport Network Expansion: Daily London Flights & Resumed Tel Aviv Route (adult/civic_opportunity, civic_value=95, floor 75) — Confirmed on plovdivairport.com and marica.bg.
+- #9 [sent] The Nutcracker – Abridged Children's Ballet (family/event_lookahead, family_fit=94, floor 50) — Confirmed on operaplovdiv.bg and grabo.bg.
+- #1 [sent] Puppet Play: "Pin and Polly's Christmas" (Коледата на Пин и Поли) (family/event_this_weekend, family_fit=92, floor 50) — Confirmed on pptheatre.com and entase.to.
+- #11 [kill] `UNVERIFIED` "Fire and Ice" Community Winter Festival (family/event_lookahead, family_fit=90, floor 50) — Past event held in January 2026 for the European Capital of Culture anniversary, confirmed on rnhm.org and plovdiv.bg.
+- #14 [sent] Low Emission Zone ('Small Ring') Driving Restrictions in Central Plovdiv (adult/civic_opportunity, civic_value=90, floor 75) — Confirmed on plovdiv.bg and bta.bg.
+- #3 [sent] Puppet Play: "What is Christmas?" (Какво е Коледа?) (family/event_this_weekend, family_fit=88, floor 50) — Confirmed on entase.com and podtepeto.com.
+- #12 [sent] Aviation Museum Krumovo (Музей на авиацията) (family/evergreen, family_fit=88, exempt) — catalog evergreen
+- #5 [sent] Kapana Christmas Market (Коледен базар Капана) (family/event_this_weekend, family_fit=86, floor 50) — Confirmed on kapana.eu and marica.bg.
+- #10 [kill] `UNVERIFIED` Children's Musical: "The Wolf and the Seven Little Goats" (family/event_lookahead, family_fit=85, floor 50) — Historical confusion with a January 2026 date; Stara Zagora Opera is touring the Netherlands through mid-January 2027 as confirmed on operasz.bg.
+- #13 [keep] Bubbu Bear Children's Center & Play Zone (family/evergreen, family_fit=85, exempt) — catalog evergreen
+- #16 [sent] Expanded IKEA Store and Showroom at Plovdiv Plaza Mall (adult/civic_opportunity, civic_value=85, floor 75) — Confirmed on ikea.bg and plovdivplaza.bg.
+- #4 [sent] Children's Musical: "Beard Glue" (Лепило за брада) (family/event_this_weekend, family_fit=84, floor 50) — Confirmed on operaplovdiv.bg and eventim.bg.
+- #6 [sent] Christmas Under the Birches Festival (Коледа под Брезите) (family/event_this_weekend, family_fit=82, floor 50) — Confirmed on south-plovdiv.bg and marica.bg.
+- #7 [sent] Puppet Premiere: "Legend of the Christmas Tree" (Легенда за коледната елха) (family/event_this_weekend, family_fit=80, floor 50) — Confirmed on starazagora.bg and pierrot-bg.com.
+- #21 [sent] XMAS Techno Night: Christian Craken, Vasco UG & Chris Bau (adult/event_thisweek, adult_fit=78, floor 70) — Confirmed on bilet.bg and allevents.in.
+- #17 [sent] `SRC:unsourced` Premiere Screenings: 'Dune: Part Three' in Original English Audio (adult/event_this_weekend, adult_fit=76, floor 70) — Confirmed on warnerbros.com and cinemacity.bg.
+- #18 [sent] ICE PARK Plovdiv: Central Open-Air Ice Rink (adult/event_this_weekend, adult_fit=74, floor 70) — Confirmed on icepark.bg and plovdiv.bg.
+- #8 [skipped] Ballet: "The Nutcracker" (Лешникотрошачката) (family/event_thisweek, family_fit=72, floor 50) — dropped: venue cap (2/venue); Confirmed on operaplovdiv.bg and eventim.bg.
+- #19 [sent] Graphic Art Exhibition: 'The Quiet Co-Author' (Works from Spas Halachev's Collection) (adult/event_this_weekend, adult_fit=72, floor 70) — Confirmed on abrisgallery.com and kapana.bg.
+- #20 [sent] Tchaikovsky's 'The Nutcracker' Ballet by Plovdiv State Opera (adult/event_thisweek, adult_fit=70, floor 70) — Confirmed on operaplovdiv.bg and eventim.bg.

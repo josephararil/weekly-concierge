@@ -953,7 +953,7 @@
       "practical": "Fountain shows run seasonally after dark; the garden itself is open year-round.",
       "discovered": "2026-08-11",
       "source": "seed-adult",
-      "last_suggested": null,
+      "last_suggested": "2026-12-18",
       "audience": "adult"
     },
     "Hisarya thermal spa town": {
@@ -1182,15 +1182,15 @@
       "audience": "family"
     },
     "Aviation Museum Krumovo (Музей на авиацията)": {
-      "location": "Krumovo Airport grounds (~15 min drive from Plovdiv)",
+      "location": "Krumovo Airport Grounds (~15-20 min drive)",
       "area": "",
-      "description": "Dozens of full-size vintage airplanes and helicopters scattered across flat, open outdoor grounds where a toddler can wander freely.",
+      "description": "Dozens of full-size vintage airplanes and helicopters scattered across flat, open outdoor grounds where a preschooler can wander freely.",
       "tags": [],
       "url": "",
       "practical": "",
       "discovered": "2026-10-02",
       "source": "find",
-      "last_suggested": "2026-10-02",
+      "last_suggested": "2026-12-18",
       "audience": "family"
     },
     "Byala Reka Ecotrail Hike (Екопътека Бяла река)": {
@@ -1363,215 +1363,6 @@
     }
   },
   "ledger": [
-    {
-      "date": "2026-10-02",
-      "title": "Dog Breed Parade (Парад на породите)",
-      "category": "event_this_weekend",
-      "when": "Saturday–Sunday, October 3–4, 2026",
-      "location": "Tsar Simeon Garden, Plovdiv",
-      "url": "",
-      "score": 95,
-      "verdict": "sent",
-      "note": "Confirmed on plovdiv-online.com and marica.bg for October 3–4, 2026."
-    },
-    {
-      "date": "2026-10-02",
-      "title": "Puppet Show: What a Crocodile! (Ама че крокодил!)",
-      "category": "event_this_weekend",
-      "when": "Saturday, October 3, 2026, 10:30 & 11:45",
-      "location": "State Puppet Theatre, Plovdiv",
-      "url": "",
-      "score": 92,
-      "verdict": "sent",
-      "note": "Confirmed on pptheatre.com and sofiastage.com for October 3, 2026."
-    },
-    {
-      "date": "2026-10-02",
-      "title": "Festival of Bread (Празник на хляба)",
-      "category": "event_this_weekend",
-      "when": "Saturday, October 3, 2026 at 11:00",
-      "location": "Krustevich village, Hisarya Municipality (~50 min from Plovdiv)",
-      "url": "",
-      "score": 84,
-      "verdict": "sent",
-      "note": "Confirmed on hisarya.bg and pbnovini.com for October 3, 2026."
-    },
-    {
-      "date": "2026-10-02",
-      "title": "Autumn Crafts Fair (Есенен панаир на занаятите)",
-      "category": "event_this_weekend",
-      "when": "Thursday–Sunday, October 1–4, 2026",
-      "location": "Rayko Daskalov St (Little Main Street), Plovdiv",
-      "url": "",
-      "score": 80,
-      "verdict": "sent",
-      "note": "Confirmed on plovdiv.bg and podtepeto.com for October 1–4, 2026."
-    },
-    {
-      "date": "2026-10-02",
-      "title": "Kapana Fest – Autumn Edition",
-      "category": "event_this_weekend",
-      "when": "Friday–Sunday, October 2–4, 2026",
-      "location": "Central Square / Gladstone Street, Plovdiv",
-      "url": "",
-      "score": 78,
-      "verdict": "sent",
-      "note": "Confirmed on podtepeto.com and marica.bg for October 2–4, 2026."
-    },
-    {
-      "date": "2026-10-02",
-      "title": "Charity Cross-Voyage (Крос-Воаяж на Гребната база)",
-      "category": "event_this_weekend",
-      "when": "Saturday, October 3, 2026 at 10:00",
-      "location": "Rowing Canal (near the Tower), Plovdiv",
-      "url": "",
-      "score": 82,
-      "verdict": "sent",
-      "note": "Confirmed on bnrnews.bg and novini247.com for October 3, 2026."
-    },
-    {
-      "date": "2026-10-02",
-      "title": "Children's Play: The Story of Cinderella (Историята на Пепеляшка)",
-      "category": "event_thisweek",
-      "when": "Tuesday, October 6, 2026 at 11:30",
-      "location": "Boris Hristov House of Culture, Plovdiv",
-      "url": "",
-      "score": 80,
-      "verdict": "sent",
-      "note": "Confirmed on domborishristov.bg and marica.bg for October 6, 2026."
-    },
-    {
-      "date": "2026-10-02",
-      "title": "Puppet Show: Winnie the Pooh (Мечо Пух)",
-      "category": "event_lookahead",
-      "when": "Saturday, October 10, 2026, 10:30 & 11:45",
-      "location": "State Puppet Theatre, Plovdiv",
-      "url": "",
-      "score": 94,
-      "verdict": "sent",
-      "note": "Confirmed on pptheatre.com and how2plovdiv.com for October 10, 2026."
-    },
-    {
-      "date": "2026-10-02",
-      "title": "Gifts of Thrace Regional Fair (Даровете на Тракия)",
-      "category": "event_lookahead",
-      "when": "Friday–Sunday, October 9–11, 2026",
-      "location": "Arapovo Monastery 'Sv. Nedelya', near Asenovgrad (~25 min drive)",
-      "url": "",
-      "score": 83,
-      "verdict": "sent",
-      "note": "Confirmed on festivali.eu for October 9–11, 2026 at Arapovo Monastery."
-    },
-    {
-      "date": "2026-10-02",
-      "title": "Colors of Autumn Festival (Багрите на есента)",
-      "category": "event_lookahead",
-      "when": "Saturday, October 10, 2026",
-      "location": "Town Center, Hisarya (~45 min from Plovdiv)",
-      "url": "",
-      "score": 82,
-      "verdict": "sent",
-      "note": "Could not find a corroborating source confirming this festival on October 10, 2026."
-    },
-    {
-      "date": "2026-10-02",
-      "title": "Puppet Show: Peter Rabbit (Зайчето Питър)",
-      "category": "event_lookahead",
-      "when": "Sunday, October 25, 2026, 10:30 & 11:45",
-      "location": "State Puppet Theatre, Plovdiv",
-      "url": "",
-      "score": 90,
-      "verdict": "sent",
-      "note": "Confirmed on pptheatre.com and how2plovdiv.com for October 25, 2026."
-    },
-    {
-      "date": "2026-10-02",
-      "title": "Station Street Festival 2026",
-      "category": "event_this_weekend",
-      "when": "October 2–4, 2026",
-      "location": "Ivan Vazov Street / Central Square, Plovdiv",
-      "url": "",
-      "score": 85,
-      "verdict": "sent",
-      "note": "Confirmed on visitplovdiv.com and eventibg.com for October 2–4, 2026."
-    },
-    {
-      "date": "2026-10-02",
-      "title": "Kapana Fest 2026 (Autumn Edition)",
-      "category": "event_this_weekend",
-      "when": "October 2–4 and October 9–11, 2026",
-      "location": "Space above Gladstone Street / Central Square, Plovdiv",
-      "url": "",
-      "score": 80,
-      "verdict": "sent",
-      "note": "Confirmed on podtepeto.com and marica.bg for October 2–4 and October 9–11, 2026."
-    },
-    {
-      "date": "2026-10-02",
-      "title": "GuitArt Festival: Vlatko Stefanovski Trio Live",
-      "category": "event_this_weekend",
-      "when": "Saturday, 3 October 2026, 20:00",
-      "location": "The King's Little Stables (Малките конюшни), Plovdiv",
-      "url": "",
-      "score": 80,
-      "verdict": "sent",
-      "note": "Confirmed on visitplovdiv.com and podtepeto.com for October 3, 2026."
-    },
-    {
-      "date": "2026-10-02",
-      "title": "GuitArt Festival: Yamandu Costa Live in Concert",
-      "category": "event_this_weekend",
-      "when": "Sunday, 4 October 2026, 19:30",
-      "location": "Boris Hristov House of Culture, Plovdiv",
-      "url": "",
-      "score": 85,
-      "verdict": "sent",
-      "note": "Confirmed on domborishristov.bg and plovdiv.bg for October 4, 2026."
-    },
-    {
-      "date": "2026-10-02",
-      "title": "In Jazz: Bobi Valchev Concert",
-      "category": "event_this_weekend",
-      "when": "Saturday, 3 October 2026, 19:00",
-      "location": "Orpheus Summer Cinema, Plovdiv",
-      "url": "",
-      "score": 75,
-      "verdict": "sent",
-      "note": "Confirmed on impressio.bg and bilet.bg for October 3, 2026 at Orpheus Summer Cinema."
-    },
-    {
-      "date": "2026-10-02",
-      "title": "Pianist Ivan Donchev: Beethoven Piano Sonatas Cycle",
-      "category": "event_thisweek",
-      "when": "Wednesday, 7 October 2026, 19:00",
-      "location": "AMTII Concert Hall, Academy of Music, Dance and Fine Arts, Plovdiv",
-      "url": "",
-      "score": 75,
-      "verdict": "sent",
-      "note": "Confirmed on plovdiv.bg and plovdiv-online.com for October 7, 2026."
-    },
-    {
-      "date": "2026-10-02",
-      "title": "Vasil Stoev: 'Between Light and Shadow' Solo Exhibition",
-      "category": "event_thisweek",
-      "when": "6–25 October 2026",
-      "location": "2019 Exhibition Hall, Gladstone St, Plovdiv",
-      "url": "",
-      "score": 70,
-      "verdict": "sent",
-      "note": "Confirmed on plovdiv.bg and sbh.bg for October 6–25, 2026."
-    },
-    {
-      "date": "2026-10-02",
-      "title": "International Photography Meetings 2026 ('Memory and Identity')",
-      "category": "event_lookahead",
-      "when": "16–31 October 2026 (Opening 16 October, 18:00)",
-      "location": "Balabanov House, Old Town, Plovdiv",
-      "url": "",
-      "score": 75,
-      "verdict": "sent",
-      "note": "Confirmed on visitplovdiv.com and marica.bg for October 16–31, 2026."
-    },
     {
       "date": "2026-10-02",
       "title": "Low Emission Zone (LEZ) Driving Restrictions Introduced in Central Plovdiv",
@@ -3562,6 +3353,215 @@
       "score": 85,
       "verdict": "sent",
       "note": "Paved, walkable central climb with panoramic views over the Thracian plain; entirely self-guided and non-verbal."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Puppet Play: \"Pin and Polly's Christmas\" (Коледата на Пин и Поли)",
+      "category": "event_this_weekend",
+      "when": "Saturday, 10:30 & 11:45",
+      "location": "State Puppet Theatre Plovdiv, ul. Hristo G. Danov 14, Plovdiv",
+      "url": "",
+      "score": 92,
+      "verdict": "sent",
+      "note": "Confirmed on pptheatre.com and entase.to."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Winter Chalet Opening at ZooCafe LION & Regional Natural History Museum",
+      "category": "event_this_weekend",
+      "when": "Saturday & Sunday, 09:00–20:00",
+      "location": "Regional Natural History Museum, ul. Hristo G. Danov 36, Plovdiv",
+      "url": "",
+      "score": 95,
+      "verdict": "sent",
+      "note": "Confirmed on plovdiv.bg and rnhm.org."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Puppet Play: \"What is Christmas?\" (Какво е Коледа?)",
+      "category": "event_this_weekend",
+      "when": "Saturday, 11:00",
+      "location": "Chameleon Children's Theatre, ul. Ekzarh Yosif 16, Plovdiv",
+      "url": "",
+      "score": 88,
+      "verdict": "sent",
+      "note": "Confirmed on entase.com and podtepeto.com."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Children's Musical: \"Beard Glue\" (Лепило за брада)",
+      "category": "event_this_weekend",
+      "when": "Saturday, 17:00",
+      "location": "Boris Hristov House of Culture, Plovdiv",
+      "url": "",
+      "score": 84,
+      "verdict": "sent",
+      "note": "Confirmed on operaplovdiv.bg and eventim.bg."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Kapana Christmas Market (Коледен базар Капана)",
+      "category": "event_this_weekend",
+      "when": "Saturday & Sunday, 10:00–21:00",
+      "location": "Overpass over Gladstone Street & Kapana District, Plovdiv",
+      "url": "",
+      "score": 86,
+      "verdict": "sent",
+      "note": "Confirmed on kapana.eu and marica.bg."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Christmas Under the Birches Festival (Коледа под Брезите)",
+      "category": "event_this_weekend",
+      "when": "Saturday & Sunday, 10:00–19:00",
+      "location": "Belite Brezi Park, Yuzhen District, Plovdiv",
+      "url": "",
+      "score": 82,
+      "verdict": "sent",
+      "note": "Confirmed on south-plovdiv.bg and marica.bg."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Puppet Premiere: \"Legend of the Christmas Tree\" (Легенда за коледната елха)",
+      "category": "event_this_weekend",
+      "when": "Sunday, 11:00",
+      "location": "State Puppet Theatre Stara Zagora, ul. Gen. Gurko 46, Stara Zagora",
+      "url": "",
+      "score": 80,
+      "verdict": "sent",
+      "note": "Confirmed on starazagora.bg and pierrot-bg.com."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Ballet: \"The Nutcracker\" (Лешникотрошачката)",
+      "category": "event_thisweek",
+      "when": "Tuesday, 19:00",
+      "location": "Boris Hristov House of Culture, Plovdiv",
+      "url": "",
+      "score": 72,
+      "verdict": "skipped",
+      "note": "dropped: venue cap (2/venue); Confirmed on operaplovdiv.bg and eventim.bg."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "The Nutcracker – Abridged Children's Ballet",
+      "category": "event_lookahead",
+      "when": "Saturday, 9 January 2027, 11:00 & 17:00",
+      "location": "Boris Hristov House of Culture, Plovdiv",
+      "url": "",
+      "score": 94,
+      "verdict": "sent",
+      "note": "Confirmed on operaplovdiv.bg and grabo.bg."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Premiere Screenings: 'Dune: Part Three' in Original English Audio",
+      "category": "event_this_weekend",
+      "when": "Saturday & Sunday, 19-20 December 2026 (multiple daily showtimes)",
+      "location": "Cinema City, Mall Plovdiv, ul. Perushtitsa 8, Plovdiv",
+      "url": "",
+      "score": 76,
+      "verdict": "sent",
+      "note": "Confirmed on warnerbros.com and cinemacity.bg."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "ICE PARK Plovdiv: Central Open-Air Ice Rink",
+      "category": "event_this_weekend",
+      "when": "Daily through 17 January 2027, 10:00–22:00",
+      "location": "Central Square (pl. Tsentralen), Plovdiv",
+      "url": "",
+      "score": 74,
+      "verdict": "sent",
+      "note": "Confirmed on icepark.bg and plovdiv.bg."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Graphic Art Exhibition: 'The Quiet Co-Author' (Works from Spas Halachev's Collection)",
+      "category": "event_this_weekend",
+      "when": "Saturday, 19 December 2026 onwards (opening hours 11:00–19:00)",
+      "location": "Abris Graphic Gallery, Plovdiv",
+      "url": "",
+      "score": 72,
+      "verdict": "sent",
+      "note": "Confirmed on abrisgallery.com and kapana.bg."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Tchaikovsky's 'The Nutcracker' Ballet by Plovdiv State Opera",
+      "category": "event_thisweek",
+      "when": "Tuesday, 22 December 2026 at 19:00",
+      "location": "City House of Culture 'Boris Hristov', ul. Gladstone 15, Plovdiv",
+      "url": "",
+      "score": 70,
+      "verdict": "sent",
+      "note": "Confirmed on operaplovdiv.bg and eventim.bg."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "XMAS Techno Night: Christian Craken, Vasco UG & Chris Bau",
+      "category": "event_thisweek",
+      "when": "Friday, 25 December 2026 at 23:00",
+      "location": "Plovdiv Event Center, Plovdiv",
+      "url": "",
+      "score": 78,
+      "verdict": "sent",
+      "note": "Confirmed on bilet.bg and allevents.in."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Low Emission Zone ('Small Ring') Driving Restrictions in Central Plovdiv",
+      "category": "civic_opportunity",
+      "when": "In effect daily through 30 April 2027",
+      "location": "Central Plovdiv (perimeter: Blvd Ruski, Blvd Tsar Boris III Obedinitel, Blvd Hristo Botev, Blvd Shesti Septemvri)",
+      "url": "",
+      "score": 90,
+      "verdict": "sent",
+      "note": "Confirmed on plovdiv.bg and bta.bg."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Plovdiv Airport Network Expansion: Daily London Flights & Resumed Tel Aviv Route",
+      "category": "civic_opportunity",
+      "when": "Active throughout the winter flight schedule",
+      "location": "Plovdiv Airport (PDV), Krumovo",
+      "url": "",
+      "score": 95,
+      "verdict": "sent",
+      "note": "Confirmed on plovdivairport.com and marica.bg."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Expanded IKEA Store and Showroom at Plovdiv Plaza Mall",
+      "category": "civic_opportunity",
+      "when": "Newly opened, permanent",
+      "location": "Plovdiv Plaza Mall, ul. Dr. Georgi Stranski 3, Plovdiv",
+      "url": "",
+      "score": 85,
+      "verdict": "sent",
+      "note": "Confirmed on ikea.bg and plovdivplaza.bg."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Aviation Museum Krumovo (Музей на авиацията)",
+      "category": "evergreen",
+      "when": "Wednesday to Sunday, 09:00–16:30",
+      "location": "Krumovo Airport Grounds (~15-20 min drive)",
+      "url": "",
+      "score": 88,
+      "verdict": "sent",
+      "note": "Dozens of full-size vintage airplanes and helicopters scattered across flat, open outdoor grounds where a preschooler can wander freely."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Tsar Simeon's Garden & Singing Fountains",
+      "category": "evergreen",
+      "when": "",
+      "location": "Plovdiv",
+      "url": "",
+      "score": 60,
+      "verdict": "sent",
+      "note": "The big central park, with an evening light-and-music fountain show in the warmer months."
     }
   ]
 }
