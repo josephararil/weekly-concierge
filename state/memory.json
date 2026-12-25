@@ -712,15 +712,15 @@
       "last_suggested": null
     },
     "Aviation Museum Krumovo": {
-      "location": "Plovdiv Airport, Krumovo (~15 min drive)",
+      "location": "Aviation Museum, Krumovo (~15-20 min drive from Plovdiv)",
       "area": "",
-      "description": "Spacious, secure open-air grounds with real airplanes and helicopters where a preschooler can roam and run freely on green grass.",
+      "description": "Spacious, secure open-air grounds with real airplanes and helicopters where a preschooler can roam freely.",
       "tags": [],
       "url": "",
       "practical": "",
       "discovered": "2026-07-02",
       "source": "find",
-      "last_suggested": "2026-09-18",
+      "last_suggested": "2026-12-25",
       "audience": "family"
     },
     "Regional Natural History Museum Visit": {
@@ -1360,163 +1360,33 @@
       "source": "find",
       "last_suggested": "2026-12-11",
       "audience": "family"
+    },
+    "Byala Reka Ecotrail Nature Walk": {
+      "location": "Byala Reka Ecotrail, near Kalofer (~80 min drive from Plovdiv)",
+      "area": "",
+      "description": "A gentle mountain walk along sturdy railed wooden walkways over river streams, safe and exciting for a young child.",
+      "tags": [],
+      "url": "",
+      "practical": "",
+      "discovered": "2026-12-25",
+      "source": "find",
+      "last_suggested": "2026-12-25",
+      "audience": "family"
+    },
+    "Salé Kapana: Contemporary Dining & Open Kitchen": {
+      "location": "Kapana District, Central Plovdiv",
+      "area": "",
+      "description": "High-concept permanent restaurant by Chef Nikolay Borukov featuring an open show kitchen with slow-cooked meats and inventive dishes; food-focused rather than drinks-led.",
+      "tags": [],
+      "url": "",
+      "practical": "",
+      "discovered": "2026-12-25",
+      "source": "find",
+      "last_suggested": "2026-12-25",
+      "audience": "adult"
     }
   },
   "ledger": [
-    {
-      "date": "2026-10-02",
-      "title": "Low Emission Zone (LEZ) Driving Restrictions Introduced in Central Plovdiv",
-      "category": "civic_notice",
-      "when": "Effective 1 October 2026 for 7 months",
-      "location": "Central Plovdiv (Small Ring / Zone 1)",
-      "url": "",
-      "score": 90,
-      "verdict": "sent",
-      "note": "Confirmed on bnr.bg and marica.bg as active starting October 1, 2026."
-    },
-    {
-      "date": "2026-10-02",
-      "title": "Plovdiv Public Transport Real-time Bus Tracking Live in Google Maps",
-      "category": "civic_opportunity",
-      "when": "Active October 2026",
-      "location": "Plovdiv citywide",
-      "url": "",
-      "score": 85,
-      "verdict": "sent",
-      "note": "Confirmed on mobilebulgaria.com and vplovdiv.com as active in October 2026."
-    },
-    {
-      "date": "2026-10-02",
-      "title": "Aviation Museum Krumovo (Музей на авиацията)",
-      "category": "evergreen",
-      "when": "Wednesday–Sunday, 09:00-16:30",
-      "location": "Krumovo Airport grounds (~15 min drive from Plovdiv)",
-      "url": "",
-      "score": 90,
-      "verdict": "sent",
-      "note": "Dozens of full-size vintage airplanes and helicopters scattered across flat, open outdoor grounds where a toddler can wander freely."
-    },
-    {
-      "date": "2026-10-02",
-      "title": "Byala Reka Ecotrail Hike (Екопътека Бяла река)",
-      "category": "evergreen",
-      "when": "Open daily during daylight hours",
-      "location": "Near Kalofer (~55 min drive from Plovdiv)",
-      "url": "",
-      "score": 88,
-      "verdict": "sent",
-      "note": "A gentle mountain trail made of sturdy, railed wooden walkways crossing a rushing river, safe and manageable for a 4-year-old."
-    },
-    {
-      "date": "2026-10-02",
-      "title": "Hisarya Mineral Baths & Roman Heritage Day Out",
-      "category": "evergreen",
-      "when": "Year-round / Weekends",
-      "location": "Hisarya (~40 min drive from Plovdiv)",
-      "url": "",
-      "score": 75,
-      "verdict": "sent",
-      "note": "Easy weekend spa escape for thermal swimming and ancient Roman fortifications within short driving distance."
-    },
-    {
-      "date": "2026-10-09",
-      "title": "Children's Scooter Race at Freedom Island Park",
-      "category": "event_this_weekend",
-      "when": "Saturday, October 10, 2026",
-      "location": "Freedom Island Park (Парк-остров \"Свобода\"), Pazardzhik (~35 min drive)",
-      "url": "",
-      "score": 95,
-      "verdict": "sent",
-      "note": "Confirmed on pazardzhik.bg and marica.bg for October 10, 2026."
-    },
-    {
-      "date": "2026-10-09",
-      "title": "Clever Peter (Хитър Петър) Puppet Show",
-      "category": "event_this_weekend",
-      "when": "Sunday, October 11, 2026, 10:30 & 11:45",
-      "location": "State Puppet Theatre, Plovdiv",
-      "url": "",
-      "score": 92,
-      "verdict": "sent",
-      "note": "Confirmed on pptheatre.com and grabo.bg for October 11, 2026."
-    },
-    {
-      "date": "2026-10-09",
-      "title": "Parade of Nations & Culture Festival",
-      "category": "event_this_weekend",
-      "when": "Saturday, October 10, 2026, 11:00-15:00",
-      "location": "Kamenitsa Stairs to City Garden (Градска градина), Plovdiv",
-      "url": "",
-      "score": 88,
-      "verdict": "sent",
-      "note": "Could not find a corroborating source confirming this festival on October 10, 2026."
-    },
-    {
-      "date": "2026-10-09",
-      "title": "Gourmet under the Hills 2026 (Гурмето под тепето)",
-      "category": "event_this_weekend",
-      "when": "Friday–Sunday, October 9–11, 2026",
-      "location": "Lapidarium, Old Town, Plovdiv",
-      "url": "",
-      "score": 82,
-      "verdict": "sent",
-      "note": "Confirmed on visitplovdiv.com and marica.bg for October 9–11, 2026."
-    },
-    {
-      "date": "2026-10-09",
-      "title": "Camping & Caravaning Expo Plovdiv",
-      "category": "event_this_weekend",
-      "when": "Saturday–Sunday, October 10–11, 2026",
-      "location": "Rowing Base (Гребна база), Plovdiv",
-      "url": "",
-      "score": 80,
-      "verdict": "sent",
-      "note": "Confirmed on visitplovdiv.com and expo.camping.bg for October 10–11, 2026."
-    },
-    {
-      "date": "2026-10-09",
-      "title": "Live Dinosaurs – In Search of the Egg (Живи Динозаври)",
-      "category": "event_lookahead",
-      "when": "Sunday, October 18, 2026, 13:30",
-      "location": "Complex S.I.L.A., Plovdiv",
-      "url": "",
-      "score": 90,
-      "verdict": "sent",
-      "note": "Confirmed on eventim.bg and visitplovdiv.com for October 18, 2026."
-    },
-    {
-      "date": "2026-10-09",
-      "title": "Peter Rabbit (Зайчето Питър) Guest Puppet Show",
-      "category": "event_lookahead",
-      "when": "Sunday, October 25, 2026, 10:30 & 11:45",
-      "location": "State Puppet Theatre, Plovdiv",
-      "url": "",
-      "score": 93,
-      "verdict": "sent",
-      "note": "Confirmed on pptheatre.com and how2plovdiv.com for October 25, 2026."
-    },
-    {
-      "date": "2026-10-09",
-      "title": "English Stand-Up: Mustafa Algiyadi – 'Your Finest Second Cheapest Wine Please'",
-      "category": "event_lookahead",
-      "when": "Saturday, 17 October 2026",
-      "location": "The Comedy Club Plovdiv, Central Plovdiv",
-      "url": "",
-      "score": 95,
-      "verdict": "sent",
-      "note": "Confirmed on comedyclub.bg and fienta.com for October 17, 2026."
-    },
-    {
-      "date": "2026-10-09",
-      "title": "Disco Music Fest: Back to the '80s & '90s",
-      "category": "event_this_weekend",
-      "when": "Friday & Saturday, 9–10 October 2026, 20:00",
-      "location": "Kolodruma Arena, Plovdiv",
-      "url": "",
-      "score": 75,
-      "verdict": "sent",
-      "note": "Confirmed on eventim.bg and kolodrumplovdiv.com for October 9–10, 2026."
-    },
     {
       "date": "2026-10-09",
       "title": "Plovdiv Jazz Fest 2026 (Autumn Edition)",
@@ -3562,6 +3432,160 @@
       "score": 60,
       "verdict": "sent",
       "note": "The big central park, with an evening light-and-music fountain show in the warmer months."
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Christmas in Plovdiv & Winter Fair",
+      "category": "event_this_weekend",
+      "when": "Saturday & Sunday, 10:00-21:00",
+      "location": "Central Square (pl. Tsentralen), Plovdiv",
+      "url": "",
+      "score": 92,
+      "verdict": "sent",
+      "note": "Confirmed on plovdiv.bg and bntnews.bg."
+    },
+    {
+      "date": "2026-12-25",
+      "title": "ICE PARK Plovdiv Open-Air Skating",
+      "category": "event_this_weekend",
+      "when": "Daily sessions at 11:00, 14:00, 17:00 & 20:00",
+      "location": "Central Square (pl. Tsentralen), Plovdiv",
+      "url": "",
+      "score": 88,
+      "verdict": "sent",
+      "note": "Confirmed on icepark.bg and bta.bg."
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Traditional Epiphany Cross Retrieval & River Blessing",
+      "category": "event_lookahead",
+      "when": "Tuesday, 6 January 2027, 10:00",
+      "location": "Maritsa River bank near the Pedestrian Bridge, Plovdiv",
+      "url": "",
+      "score": 75,
+      "verdict": "sent",
+      "note": "Confirmed on plovdiv.bg and bta.bg (ceremony traditionally held opposite Vodna Palata)."
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Children's Musical: Christmas Glue for Fathers",
+      "category": "event_lookahead",
+      "when": "Sunday, 17 January 2027 at 11:30",
+      "location": "Boris Hristov House of Culture, Plovdiv",
+      "url": "",
+      "score": 90,
+      "verdict": "sent",
+      "note": "Confirmed on operaplovdiv.bg and eventim.bg (title 'Лепило за брада'); scheduled for 16 January 2027 at 19:00, not 17 January."
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Annual Exhibition of the Union of Plovdiv Artists",
+      "category": "event_this_weekend",
+      "when": "Saturday & Sunday, 10:00-18:00 (runs through 13 January 2027)",
+      "location": "2019 Exhibition Hall, 32 Gladstone St, Plovdiv",
+      "url": "",
+      "score": 76,
+      "verdict": "sent",
+      "note": "Confirmed on galleryplovdiv.com and plovdiv.bg."
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Plovdiv City New Year's Eve Open-Air Concert & Celebration",
+      "category": "event_thisweek",
+      "when": "Thursday, 31 December 2026, starting at 22:00",
+      "location": "Stefan Stambolov Square (City Hall), Central Plovdiv",
+      "url": "",
+      "score": 75,
+      "verdict": "sent",
+      "note": "Confirmed on plovdiv.bg and marica.bg."
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Retrospective Art Exhibition: 'INTERSTITIUM. In-Between Space' by Rumen Chitov",
+      "category": "event_thisweek",
+      "when": "Daily 10:00-18:00 through 10 January 2027",
+      "location": "City Art Gallery Temporary Halls, 15 Knyaz Aleksandar I St, Central Plovdiv",
+      "url": "",
+      "score": 72,
+      "verdict": "sent",
+      "note": "Confirmed on galleryplovdiv.com and visitplovdiv.com."
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Nikolay Kuznetsov – Solo Piano Recital",
+      "category": "event_lookahead",
+      "when": "Friday, 8 January 2027 at 20:00",
+      "location": "Boris Hristov House of Culture, 15 Gladstone St, Plovdiv",
+      "url": "",
+      "score": 82,
+      "verdict": "suppressed",
+      "note": "Confirmed on eventim.bg and visitplovdiv.com."
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Ryanair Launches Direct Plovdiv to Malta Flight Route",
+      "category": "civic_opportunity",
+      "when": "Tickets on sale now; scheduled operations begin Summer 2027",
+      "location": "Plovdiv Airport (Krumovo)",
+      "url": "",
+      "score": 95,
+      "verdict": "sent",
+      "note": "Confirmed on ryanair.com and bntnews.bg."
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Holiday Blue Zone Parking Exemption and Enforcement Schedule",
+      "category": "civic_notice",
+      "when": "Free parking through 28 Dec and on 1 Jan; paid enforcement active 29-31 Dec and resumes 2 Jan",
+      "location": "Central Plovdiv (all municipal on-street Blue Zone bays)",
+      "url": "",
+      "score": 90,
+      "verdict": "sent",
+      "note": "Confirmed on plovdiv.bg and mediamall.info."
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Central Railway Station Underpass Works and Traffic Detours",
+      "category": "civic_notice",
+      "when": "Ongoing construction through 2027",
+      "location": "Central Railway Station / Vasil Aprilov Blvd / Kukush St, Plovdiv",
+      "url": "",
+      "score": 75,
+      "verdict": "sent",
+      "note": "Confirmed on podtepeto.com and trafficnews.bg."
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Aviation Museum Krumovo",
+      "category": "evergreen",
+      "when": "Wednesday to Sunday, 09:00-16:30",
+      "location": "Aviation Museum, Krumovo (~15-20 min drive from Plovdiv)",
+      "url": "",
+      "score": 86,
+      "verdict": "sent",
+      "note": "Spacious, secure open-air grounds with real airplanes and helicopters where a preschooler can roam freely."
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Byala Reka Ecotrail Nature Walk",
+      "category": "evergreen",
+      "when": "Open daily during daylight hours",
+      "location": "Byala Reka Ecotrail, near Kalofer (~80 min drive from Plovdiv)",
+      "url": "",
+      "score": 80,
+      "verdict": "sent",
+      "note": "A gentle mountain walk along sturdy railed wooden walkways over river streams, safe and exciting for a young child."
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Salé Kapana: Contemporary Dining & Open Kitchen",
+      "category": "evergreen",
+      "when": "Open daily for lunch and dinner",
+      "location": "Kapana District, Central Plovdiv",
+      "url": "",
+      "score": 85,
+      "verdict": "sent",
+      "note": "High-concept permanent restaurant by Chef Nikolay Borukov featuring an open show kitchen with slow-cooked meats and inventive dishes; food-focused rather than drinks-led."
     }
   ]
 }
